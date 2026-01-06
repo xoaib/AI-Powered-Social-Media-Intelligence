@@ -1,0 +1,32 @@
+# Environment variables (Sensitive!)
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs
+*.log
+error_log.txt
+sanity_check.log
+sanity_check_2.log
+
+# System
+.DS_Store
+Thumbs.db
+
+# Project Reports
+reports/
+trend_report_*.txt
+
+# IDE
+.vscode/
+.idea/

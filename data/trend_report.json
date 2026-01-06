@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-01-06T16:54:02.109305",
+  "twitter": {
+    "error": "Twitter API credentials are not properly configured",
+    "trending_hashtags": []
+  },
+  "instagram": {
+    "error": "Instagram access token is not configured",
+    "trending_hashtags": []
+  },
+  "linkedin": {
+    "trending_topics": [
+      {
+        "name": "James Webb Space Telescope",
+        "category": "Astronomy",
+        "relevance_score": 1.0,
+        "confidence_score": 1.0
+      },
+      {
+        "name": "SpaceX Starship",
+        "category": "Space Technology",
+        "relevance_score": 1.0,
+        "confidence_score": 1.0
+      },
+      {
+        "name": "Astronomy Research",
+        "category": "Science",
+        "relevance_score": 1.0,
+        "confidence_score": 1.0
+      },
+      {
+        "name": "Space Industry Jobs",
+        "category": "Career",
+        "relevance_score": 1.0,
+        "confidence_score": 1.0
+      },
+      {
+        "name": "Quantum Computing",
+        "category": "Physics",
+        "relevance_score": 0.8,
+        "confidence_score": 0.8
+      },
+      {
+        "name": "STEM Education",
+        "category": "Education",
+        "relevance_score": 0.8,
+        "confidence_score": 0.8
+      },
+      {
+        "name": "NASA Artemis Program",
+        "category": "Space Exploration",
+        "relevance_score": 0.8,
+        "confidence_score": 0.8
+      },
+      {
+        "name": "Black Hole Photography",
+        "category": "Astrophysics",
+        "relevance_score": 0.1,
+        "confidence_score": 0.1
+      },
+      {
+        "name": "Mars Exploration",
+        "category": "Space Exploration",
+        "relevance_score": 0.1,
+        "confidence_score": 0.1
+      },
+      {
+        "name": "Dark Matter Research",
+        "category": "Physics",
+        "relevance_score": 0.1,
+        "confidence_score": 0.1
+      }
+    ],
+    "popular_formats": [
+      {
+        "name": "Carousel",
+        "description": "Multi-slide posts presenting scientific concepts or educational content"
+      },
+      {
+        "name": "Text post with stats",
+        "description": "Text-based posts highlighting key statistics or research findings"
+      },
+      {
+        "name": "Industry report",
+        "description": "Detailed analysis of industry trends with graphics and data"
+      },
+      {
+        "name": "Career advice",
+        "description": "Tips and guidance for professionals in scientific fields"
+      }
+    ],
+    "timestamp": "2026-01-06T16:54:02.109305",
+    "note": "Fallback data used - not from actual API"
+  }
+}
